@@ -1,4 +1,3 @@
-# Background and Overview
 Have you ever wanted to go see a movie or check out the latest exhibit at a museum, but you just couldn’t convince any of your friends to come with you? Have you ever found yourself with an extra ticket for a big game or show without a clue where to find someone to join you? 
 
 This is a common problem for many people and WeGo is the perfect solution!
