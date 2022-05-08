@@ -65,6 +65,35 @@
              * We should now be able to populate the past, upcoming, and saved activities 
                list on the user profile page.
 
+4. **Location and Filtering (1 day)**
+
+    a) Backend
+      * Searching for activities from the model based on filters and queries sent from the 
+        frontend. Should have a searching function that takes in various parameters for 
+        each filter we have available.
+      * Tag model and Joins table
+        * We probably want to have a table of possible tags that just have an id and a 
+          name. Then we can make these belong to many activities with some sort of joins 
+          table, so an activity can have many tags and a tag can also belong to many 
+          activities.
+        * Will need routes for creating a row in the joins table to subscribe a tag to an 
+          activity.
+      * Google Maps API implementation, saving activity location to the model and being 
+        able to search by location when creating an activity. 
+
+    b) Frontend
+      * Search bar component with filters
+      * Search actions and updates to activity reducer to reflect the current search 
+        results in the activity feed.
+
+5. **Messaging (1 day)**
+
+    a) Backend
+      * Message Model
+
+
+
+
 
 
 
