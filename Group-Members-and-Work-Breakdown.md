@@ -3,3 +3,70 @@
 * Janice Shih - Frontend Lead
 * Nicholas Angleton - Backend Lead
 * Harrison Israel - Flex (Frontend / Backend) Engineer
+
+#### Work Breakdown
+1. **User Authentication (0.5 days - 1 day)**
+
+   a) Backend
+      * User model and validations
+      * Login, signup, logout routes
+
+   b) Frontend
+      * Frontend routes for login and signup
+      * Session actions and reducer
+      * Login / Signup components
+      * Navigation bar
+      * Styling
+
+2. **User Profile (1 day)**
+
+   a) Backend
+      * Get a user and update a user in the model
+      * Connecting and saving social media accounts
+
+   b) Frontend
+      * Frontend route for user profile
+      * User actions and user reducer
+      * User profile page
+        * Main user information
+        * Upcoming activities, past activities, and saved activities
+        * This could be one component that we update information based upon what the user 
+          selects
+
+3. **Activities (1 - 1.5 days)**
+
+    a) Backend
+      * Activity model and validations
+         * Name, creator_id, description, estimated cost, estimated duration, location, a 
+           date, a group / person limit.
+         * An activity belongs to a creator.
+         * An activity has many group members and has many tags through a joins table with 
+           the Tag model.
+         * A user has many activities (past and upcoming which we can filter on frontend), 
+           saved activities, created activities.
+      * Fetch all activities, create an activity, fetch an activity, update an activity, 
+         delete an activity
+
+    b) Frontend
+
+      * Frontend routes (‘/’ and potentially ‘/activities/:activityId’)
+      * Activity actions and reducer
+      * Components
+          * Activity index
+             * Grid view of activity ‘cards’ that will be shown on the main splash page
+          * Activity show modal
+             * Will include general information about the activity
+             * Will have user information for the activity creator and will allow users to 
+               request to join.
+             * It will also show a list of all users who have been approved so far.
+             * The activity creator should be able to edit the activity details and approve 
+               requests from this component.
+          * Activity lists and list items on User profile page
+             * We should now be able to populate the past, upcoming, and saved activities 
+               list on the user profile page.
+
+
+
+
+
+
