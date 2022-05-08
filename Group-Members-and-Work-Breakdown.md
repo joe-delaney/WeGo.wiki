@@ -90,6 +90,44 @@
 
     a) Backend
       * Message Model
+        * Id, group_id (belongs to a message group), text, and timestamps
+        * A message belongs to a specific message group
+      * Routes for creating a message, fetching messages, updating messages, and deleting messages.
+      * Chat group Model
+        * Id, timestamps.
+        * A chat group has many messages and has many users.
+        * A user has many group chats. 
+        * We will need a subscription joins table to connect users with chat groups.
+      * Routes for creating a group message and deleting a group message. 
+      * Websocket implementation for live chat updates.
+
+    b) Frontend
+      * Message actions and reducer
+      * Chat group actions and reducer
+      * Chat group list component 	
+      * Chat group show with message feed and message composer
+
+6. **Explore Page (0.5-1 days)**
+    * This MVP should not be too bad since we should have all of the activity styling and backend in place.
+    * We just need to pull the correct information from APIs and populate our own recommendations.
+    * We can create a model for these items that mirrors the activity model.
+
+7. **Friends (1 day)**
+
+    a) Backend
+      * Friendship model
+        * This will be a joins table to connect users to other users.
+        * A user has many friends. 
+      * Routes for creating and deleting a friendship
+
+    b) Frontend
+      * Add a friends list component to the user profile page.
+      * Users should be able to message their friends. 
+
+
+
+
+
 
 
 
