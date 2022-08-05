@@ -1,6 +1,6 @@
 Welcome to the WeGo wiki!
 
-Check out the live site here: [WeGo](https://github.com/joe-delaney/WeGo)
+Check out the live site here: [WeGo](https://wego-app.herokuapp.com/#/)
 
 # WeGo
 * [Background and Overview](https://github.com/joe-delaney/WeGo/wiki/Background-and-Overview)
